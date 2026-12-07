@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1a1](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.6.1a1) (2026-12-07)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.6.0a2...0.6.1a1)
+
+**Merged pull requests:**
+
+- fix: no upper bound on ovos-workshop, ovos-plugin-manager and ovos-adapt-parser [\#172](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/172) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.6.0a2](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.6.0a2) (2026-10-29)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.6.0a1...0.6.0a2)
@@ -304,24 +312,14 @@
 - Release 0.2.1a4 [\#75](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/75) ([github-actions[bot]](https://github.com/apps/github-actions))
 - fix: standardize urls / skill-id / pypi-name [\#74](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/74) ([JarbasAl](https://github.com/JarbasAl))
 - gl/translate [\#72](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/72) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-- adding German translations for new words [\#71](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/71) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.2.1a3](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.1a3) (2025-04-11)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.2.1a2...0.2.1a3)
 
-**Merged pull requests:**
-
-- Release 0.2.1a3 [\#70](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/70) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.2.1a2](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.1a2) (2025-04-11)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.2.0...0.2.1a2)
-
-**Merged pull requests:**
-
-- Release 0.2.1a2 [\#69](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/69) ([github-actions[bot]](https://github.com/apps/github-actions))
-- es-es/translate [\#68](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/68) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.2.0](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.0) (2025-04-11)
 
