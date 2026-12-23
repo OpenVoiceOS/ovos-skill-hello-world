@@ -33,7 +33,7 @@ end2end = [
     "pytest>=5.2.4",
     "pytest-timeout>=2.0.0",
     "ovoscope>=1.12.1a1",
-    "ovos-core>=2.0.0a1",
+    "ovos-core>=3.7.23a1",
     "ovos-bus-client",
     "ovos-adapt-parser>=1.0.9",
     "padacioso>=1.0.0",
