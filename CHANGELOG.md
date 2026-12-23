@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1a2](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.6.1a2) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.6.1a1...0.6.1a2)
+
+**Merged pull requests:**
+
+- test: expect the bare intent name in ovos.intent.matched [\#175](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/175) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.6.1a1](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.6.1a1) (2026-12-07)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.6.0a2...0.6.1a1)
@@ -311,7 +319,6 @@
 
 - Release 0.2.1a4 [\#75](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/75) ([github-actions[bot]](https://github.com/apps/github-actions))
 - fix: standardize urls / skill-id / pypi-name [\#74](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/74) ([JarbasAl](https://github.com/JarbasAl))
-- gl/translate [\#72](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/72) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.2.1a3](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.1a3) (2025-04-11)
 
