@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1a4](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.6.1a4) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.6.1a3...0.6.1a4)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#178](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/178) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.6.1a3](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.6.1a3) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.6.1a2...0.6.1a3)
@@ -303,17 +311,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.2.1...0.2.2a1)
 
-**Merged pull requests:**
-
-- gl/translate [\#77](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/77) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-
 ## [0.2.1](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.1) (2025-05-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.2.1a5...0.2.1)
-
-**Merged pull requests:**
-
-- Release 0.2.1a5 [\#76](https://github.com/OpenVoiceOS/ovos-skill-hello-world/pull/76) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.2.1a5](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.1a5) (2025-05-15)
 
@@ -337,15 +337,15 @@
 
 ## [0.2.0a1](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.2.0a1) (2025-04-11)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.1.15a3...0.2.0a1)
-
-## [0.1.15a3](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.1.15a3) (2025-03-27)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.1.15a1...0.1.15a3)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.1.15a1...0.2.0a1)
 
 ## [0.1.15a1](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.1.15a1) (2025-03-27)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.1.15a2...0.1.15a1)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.1.15a3...0.1.15a1)
+
+## [0.1.15a3](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.1.15a3) (2025-03-27)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-hello-world/compare/0.1.15a2...0.1.15a3)
 
 ## [0.1.15a2](https://github.com/OpenVoiceOS/ovos-skill-hello-world/tree/0.1.15a2) (2025-03-27)
 
