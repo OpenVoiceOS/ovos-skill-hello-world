@@ -35,10 +35,11 @@ uv pip install --python .venv/bin/python --prerelease=allow -e '.[end2end]'
 .venv/bin/python -m pytest test/end2end/
 ```
 
-Lint (`.github/workflows/lint.yml`):
+Lint (`.github/workflows/lint.yml`). CI installs ruff in its own step, at the release that the shared `gh-automations` workflow pins. No extra holds ruff:
 
 ```bash
-ruff check .
+uv pip install --python .venv/bin/python ruff==0.15.22
+.venv/bin/ruff check .
 ```
 
 Documentation:

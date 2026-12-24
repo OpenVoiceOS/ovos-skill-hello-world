@@ -133,7 +133,8 @@ for lang, *sentences in rows:
 
 blacklists = {str(p.relative_to(LOCALE)) for p in LOCALE.rglob("*.blacklist")}
 check(blacklists == {"es-CO/intents/how_are_you.blacklist"}, f"{page}: blacklist files {blacklists}")
-words = re.findall(r'"([^"]+)"', next(l for l in text(page).splitlines() if "how_are_you.blacklist" in l))
+blacklist_line = next(line for line in text(page).splitlines() if "how_are_you.blacklist" in line)
+words = re.findall(r'"([^"]+)"', blacklist_line)
 check(words == lines("es-CO", "intents", "how_are_you.blacklist"), f"{page}: blacklist words {words}")
 
 intent_count = len(handlers)

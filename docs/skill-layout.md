@@ -79,7 +79,7 @@ The `intent_handler` decorator connects an intent file to a method. The greeting
 
 Each language has its own word for "world" in `hello_world_keyword.voc`, so the code is the same for all languages.
 
-`speak_hello_world` calls `speak_dialog` with `wait=True`, so the method waits for the speech to end.
+`speak_hello_world` calls `speak_dialog` with `wait=True`, so the method waits for the speech to end, for 15 seconds at most.
 
 ## Bus messages
 
